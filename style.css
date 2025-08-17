@@ -1,2 +1,6 @@
 #first{text-indent: 34%;}
 #2{text-indent: 50px;}
+#3{height: 40px;
+width: 40px;
+box-shadow: 12px 12px 1px;}
+#last{text-shadow: 50px 50x 1px;}
